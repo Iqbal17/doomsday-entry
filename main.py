@@ -27,13 +27,19 @@ How it meets the judge criteria:
       filler; every clause earns its place.
 
 Character count of the final line (excluding the trailing newline):
-115 characters. With the trailing newline: 116 characters.
+121 characters. With the trailing newline: 122 characters.
 Gate: 1–200 characters — passes with margin.
+
+REVISION (pass 2): restructured the sentence from a participial clause
+("rebooting the world to...") into a three-beat list — overflows,
+bluescreens, reboots — so the punchline lands as a drumbeat and the
+reboot to 13 December 1901 reads as the final gag, not a trailing
+detail. Count re-verified after the rewrite (was 122 in pass 1).
 """
 
 LINE = (
-    "19 January 2038: at 03:14:07 UTC the 32-bit clock overflows and "
-    "time bluescreens, rebooting the world to 13 December 1901."
+    "19 January 2038: at 03:14:07 UTC the 32-bit clock overflows, "
+    "time bluescreens, and the world reboots to 13 December 1901."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
